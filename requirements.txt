@@ -1,0 +1,6 @@
+ag2[openai]<1
+openai
+python-dotenv
+pydantic
+jupyter
+ipykernel
